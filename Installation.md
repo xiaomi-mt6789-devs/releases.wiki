@@ -19,6 +19,7 @@ You need to install MIUI V14.0.2.0.TLYMIXM (Global) firmware before installing t
 * Flash the provided `boot` image using `fastboot flash boot boot.img`
 * Flash the provided `vendor_boot` image using `fastboot flash vendor_boot vendor_boot.img`
 * Reboot your tablet using `fastboot reboot` and hold the `Volume Up` until you see the recovery screen
+  * **DON'T USE `fastboot reboot recovery`, it *CAN* result in a brick if there's a problem booting the recovery.
 
 ### Flashing the ROM
 
@@ -29,6 +30,7 @@ You need to install MIUI V14.0.2.0.TLYMIXM (Global) firmware before installing t
     * Go to `Apply Update > From ADB` in the Lineage Recovery using Volume Keys
     * On your PC, type `adb sideload <path to rom.zip>` (without the `<>`) (You can safely Ignore any "Signature verification
 failed" errors and select "Yes")
+    * If the recovery asks for rebooting to install additional packages, select `NO`
     * If everything went fine, reboot to your new LineageOS installation using `Reboot System` in LineageOS Recovery
 
 * If you want to install Google Apps, you may need to wait for LineageOS to boot completely, then reboot to recovery, format d
