@@ -11,7 +11,7 @@
 
 ### Firmware
 
-You need to install MIUI V14.0.2.0.TLYMIXM (Global) firmware before installing the ROM.
+You need to install at MIUI V14.0.2.0.TLYMIXM (Global) firmware before installing the ROM. Latest tested version was `OS 1.0.4.0 ULYMIXM`
 
 ### Booting the recovery
 
@@ -33,5 +33,4 @@ failed" errors and select "Yes")
     * If the recovery asks for rebooting to install additional packages, select `NO`
     * If everything went fine, reboot to your new LineageOS installation using `Reboot System` in LineageOS Recovery
 
-* If you want to install Google Apps, you may need to wait for LineageOS to boot completely, then reboot to recovery, format d
-ata and flash the Gapps zip using `adb sideload`
+* If you want to install Google Apps, you may need to wait for LineageOS to boot completely, then reboot to recovery, format data and flash the Gapps zip using `adb sideload`
